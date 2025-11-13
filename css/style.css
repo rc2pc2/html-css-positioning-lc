@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+}
+
+.box-violet{
+    background-color: violet;
+}
+
+.box-green{
+    background-color: green;
+    height: 100px;
+    width: 150px;
+    border: 3px solid lime;
+}
+
+.box-relative{
+    position: relative;
+}
+
+.mini-box{
+    height: 50px;
+    width: 50px;
+    background-color: lime;
+    border: solid 2px blue;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
